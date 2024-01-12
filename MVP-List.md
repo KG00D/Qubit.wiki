@@ -28,4 +28,7 @@ Qubit is a next generation, asset management software that provides Wall Street 
 ### Portfolio/Account/Asset Modified Dietz Calculation
 * Users can calculate true portfolio/account/asset level performance regardless of where assets are held 
 
+### Asset Watch List
+* Users can add ticker symbols to a saved watch list
+
 
